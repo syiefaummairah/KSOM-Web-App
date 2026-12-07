@@ -1,0 +1,6 @@
+
+streamlit
+pandas
+numpy
+MiniSom
+scikit-learn
